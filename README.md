@@ -1,12 +1,12 @@
-<!-- Banner 3D Animado (Motion Design) -->
+<!-- Banner Animado (Time Gradient + Twinkling Stars) -->
 <div align="center">
-  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" alt="3D Neon Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=timeGradient&height=220&section=header&text=Jo%C3%A3o%20Victor%20S.&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Front-end%20Developer&descAlignY=60&descAlign=50" alt="Dynamic Banner" width="100%" />
 </div>
 
 <div align="center">
   <br>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Front-end+Developer;HTML,+CSS,+JavaScript;C%2B%2B+%26+Python;Building+the+Future+of+Web" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Front-end+Developer;HTML,+CSS,+JavaScript;C%2B%2B+%26+Python;Architecting+the+Web" alt="Typing SVG" />
   </a>
 </div>
 
