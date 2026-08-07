@@ -1,12 +1,7 @@
-<!-- Banner Animado (Time Gradient + Twinkling Stars) -->
+<!-- Banner de Motion Typography (Tipografia Dinâmica) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=timeGradient&height=220&section=header&text=Jo%C3%A3o%20Victor%20S.&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Front-end%20Developer&descAlignY=60&descAlign=50" alt="Dynamic Banner" width="100%" />
-</div>
-
-<div align="center">
-  <br>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Front-end+Developer;HTML,+CSS,+JavaScript;C%2B%2B+%26+Python;Architecting+the+Web" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=55&pause=1000&color=A855F7&center=true&vCenter=true&width=800&height=250&lines=JO%C3%83O+VICTOR+S.;FRONT-END+DEV;MOTION+%26+WEB+3D;ARCHITECTING+UI" alt="Typing SVG" />
   </a>
 </div>
 
