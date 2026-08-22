@@ -1,10 +1,10 @@
 <div align="center">
 
-# João Victor S. Catatatau
+# João Victor S.
 
 **Desenvolvedor de Software**
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=2800&pause=900&color=2F81F7&center=true&vCenter=true&repeat=true&width=540&height=36&lines=Front-end+%E2%80%A2+Interfaces+claras+e+responsivas;IA+%E2%80%A2+Solu%C3%A7%C3%B5es+inteligentes+e+aplicadas;Automa%C3%A7%C3%A3o+%E2%80%A2+Software+para+problemas+reais" alt="Front-end, inteligência artificial e automação" />
+<p>Front-end • IA • Automação</p>
 
 <a href="mailto:jaovitorzds@gmail.com">
   <img src="https://img.shields.io/badge/Disponibilidade-Aberto%20a%20oportunidades-1F883D?style=flat-square" alt="Aberto a oportunidades" />
