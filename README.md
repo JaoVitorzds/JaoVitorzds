@@ -4,7 +4,9 @@
 
 **Desenvolvedor de Software**
 
-<p>Front-end • IA • Automação</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=2200&pause=1000&color=2F81F7&center=true&vCenter=true&repeat=false&width=360&height=30&lines=Front-end+%E2%80%A2+IA+%E2%80%A2+Automa%C3%A7%C3%A3o" alt="Front-end • IA • Automação" />
+</p>
 
 <a href="mailto:jaovitorzds@gmail.com">
   <img src="https://img.shields.io/badge/Disponibilidade-Aberto%20a%20oportunidades-1F883D?style=flat-square" alt="Aberto a oportunidades" />
