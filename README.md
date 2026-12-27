@@ -1,7 +1,9 @@
+<p>
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/joao-mobile.webp">
   <img width="100%" src="./assets/joao.webp" alt="João Victor S. — Desenvolvedor front-end">
 </picture>
+</p>
 
 Gosto de explorar o que uma interface pode fazer além do clique. Já transformei o vídeo da webcam em [arte ASCII](https://github.com/JaoVitorzds/ASCII-Camera) e criei um [overlay para jogos](https://github.com/JaoVitorzds/ControllerOverlay) que mostra os botões do controle em tempo real.
 
@@ -14,14 +16,14 @@ Gosto de explorar o que uma interface pode fazer além do clique. Já transforme
       <h3>ZAZU</h3>
       <p>Uma experiência 3D no navegador. Acompanhe a queda livre de três latas do céu até o gelo.</p>
       <p><code>JavaScript</code> <code>WebGL2</code></p>
-      <p><a href="https://jaovitorzds.github.io/zazu/"><b>Abrir site ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/JaoVitorzds/zazu">Código</a></p>
+      <p><a href="https://jaovitorzds.github.io/zazu/"><b>Site</b></a> · <a href="https://github.com/JaoVitorzds/zazu">Código</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://atlasassite.netlify.app/"><img width="100%" src="./assets/atlas.webp" alt="ATLAS — assistente pessoal para Windows"></a>
       <h3>ATLAS</h3>
       <p>Um assistente que roda no Windows e usa comandos de voz para abrir apps e controlar a música.</p>
       <p><code>React</code> <code>Python</code> <code>Ollama</code></p>
-      <p><a href="https://atlasassite.netlify.app/"><b>Abrir site ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/JaoVitorzds/ATLAS-Assitant">Código</a></p>
+      <p><a href="https://atlasassite.netlify.app/"><b>Site</b></a> · <a href="https://github.com/JaoVitorzds/ATLAS-Assitant">Código</a></p>
     </td>
   </tr>
 </table>
