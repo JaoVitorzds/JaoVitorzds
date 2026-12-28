@@ -1,7 +1,7 @@
 <p>
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/joao-mobile.gif">
-    <img width="100%" src="./assets/joao.gif" alt="João Victor — Desenvolvedor. Interfaces 3D e automação no PC.">
+    <source media="(max-width: 600px)" srcset="./assets/entardecer-mobile.gif">
+    <img width="100%" src="./assets/entardecer.gif" alt="João Victor — Uma paisagem ao pôr do sol se transforma em arte ASCII.">
   </picture>
 </p>
 
