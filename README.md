@@ -1,19 +1,17 @@
 <p>
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/joao-victor-mobile.gif">
-    <img width="100%" src="./assets/joao-victor.gif" alt="João Victor — Desenvolvedor web. Crio sites em 3D e automatizo tarefas no computador.">
+    <source media="(max-width: 600px)" srcset="./assets/joao-mobile.gif">
+    <img width="100%" src="./assets/joao.gif" alt="João Victor — Desenvolvedor. Interfaces 3D e automação no PC.">
   </picture>
 </p>
 
-Crio sites em 3D e ferramentas para Windows. Já transformei o vídeo da webcam em [arte ASCII](https://github.com/JaoVitorzds/ASCII-Camera) e fiz um [painel que mostra os botões do controle](https://github.com/JaoVitorzds/ControllerOverlay) enquanto jogo.
-
 ## Projetos em destaque
 
-<a href="https://jaovitorzds.github.io/openpass/demo/"><img width="100%" src="./assets/openpass-br.webp" alt="OpenPass — Teste o cartão fidelidade do Café Aurora com sete de oito carimbos."></a>
+<a href="https://jaovitorzds.github.io/openpass/"><img width="100%" src="./assets/openpass-br.webp" alt="OpenPass — Conheça o projeto de cartão fidelidade digital."></a>
 
-**[OpenPass](https://github.com/JaoVitorzds/openpass)** é um sistema de fidelidade de código aberto. Na demonstração, adicione o último carimbo e resgate um café grátis.
+**[OpenPass](https://jaovitorzds.github.io/openpass/)** permite criar cartões de fidelidade digitais, registrar compras e oferecer recompensas aos clientes.
 
-[**Testar agora**](https://jaovitorzds.github.io/openpass/demo/) · [Tutorial](https://jaovitorzds.github.io/openpass/demo/?tour=1) · [Código](https://github.com/JaoVitorzds/openpass)
+[**Conhecer o projeto**](https://jaovitorzds.github.io/openpass/) · [Código](https://github.com/JaoVitorzds/openpass)
 
 <table>
   <tr>
